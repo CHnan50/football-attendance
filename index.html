@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Football Attendance & Vote</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>⚽ Football Attendance & Vote</h1>
+
+<div class="add-player">
+  <input type="text" id="playerName" placeholder="Player name">
+  <button onclick="addPlayer()">Add Player</button>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Status</th>
+      <th>Absence</th>
+      <th>Vote</th>
+      <th>Edit</th>
+    </tr>
+  </thead>
+  <tbody id="playerTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
